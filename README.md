@@ -29,3 +29,31 @@ created in the file's native rate and consumed in real time (`SkyDirectDac: Audi
 degradation to SHARED is written into the matrix instead of being hidden.
 
 
+
+
+Disclaimer:
+# Disclaimer
+
+This project is an independent, unofficial software project. It is **not affiliated with, endorsed by, sponsored by, approved by, or connected to** Astell&Kern, iriver, Sony, Cayin, or any third-party application or service provider referenced by this project, including Amazon Music, Apple Music, QQMusic, FLO, Melon, KKBOX, AWA, and Qobuz.
+
+All product names, trademarks, logos, and brand names are the property of their respective owners. References are for identification and interoperability only and do not imply endorsement or authorization.
+
+You must not present this project as official manufacturer software, use manufacturer or third-party branding in a misleading way, impersonate the author or any contributor, misrepresent the origin or official status of the project, or remove or alter this disclaimer when redistributing. If you fork, modify, or redistribute this project, you must clearly state that your version is modified and unofficial and preserve this disclaimer and attribution.
+
+This software is provided **“AS IS”** and **“AS AVAILABLE”**, without warranty of any kind, express or implied, including warranties of merchantability, fitness for a particular purpose, compatibility, security, accuracy, availability, and non-infringement. You use it entirely at your own risk.
+
+Installing, running, modifying, or distributing this software may void warranties, brick or damage devices, corrupt firmware or data, cause instability, overheating, battery drain, account or subscription loss, or interfere with third-party applications and services. This includes, without limitation, use with Astell&Kern SA700, Sony NW-ZX2, Sony NW-WM1AM2, Cayin N6mk2, and any other device. You are solely responsible for backing up your device and data and for verifying compatibility before use. Do not use this software on any device or system you cannot afford to lose, damage, or restore.
+
+You agree to use this software only for lawful purposes and in compliance with all applicable laws, regulations, contracts, and third-party terms of service. You must not use it to bypass DRM, paid services, authentication, licensing, or access controls; gain unauthorized access; distribute malware; commit fraud; harass; or otherwise cause harm. The author does not authorize or condone any malicious, deceptive, or unlawful use.
+
+The author does not control and is not responsible for third-party applications, services, package names, versions, whitelists, firmware, or compatibility. You are responsible for complying with third-party terms and policies.
+
+To the maximum extent permitted by law, the author, maintainers, contributors, and copyright holders shall not be liable for any direct, indirect, incidental, special, consequential, exemplary, or punitive damages, including loss of data, profits, goodwill, device damage, warranty loss, repair costs, service interruption, account termination, security breaches, legal claims, fines, or any other loss arising from or related to the use of, inability to use, or reliance on this software, even if advised of the possibility of such damages.
+
+You agree to indemnify, defend, and hold harmless the author, maintainers, contributors, and copyright holders from any claims, liabilities, damages, losses, costs, and expenses, including reasonable legal fees, arising from your use or misuse of the software, your violation of this disclaimer, or your violation of any law, regulation, or third-party right or terms.
+
+The author is not obligated to provide support, updates, fixes, compatibility guarantees, or responses to issues. The author may update this disclaimer at any time; the version published in the repository is the applicable version. Continued use after changes means acceptance of the updated disclaimer.
+
+By downloading, cloning, building, installing, running, or using this software, you confirm that you have read, understood, and agreed to this disclaimer. If you do not agree, you must not use, copy, modify, or distribute this software.
+
+**This disclaimer is not legal advice. Consult a qualified lawyer in your jurisdiction before public, commercial, or regulated distribution.**
