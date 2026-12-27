@@ -56,4 +56,3 @@ The author is not obligated to provide support, updates, fixes, compatibility gu
 
 By downloading, cloning, building, installing, running, or using this software, you confirm that you have read, understood, and agreed to this disclaimer. If you do not agree, you must not use, copy, modify, or distribute this software.
 
-**This disclaimer is not legal advice. Consult a qualified lawyer in your jurisdiction before public, commercial, or regulated distribution.**
